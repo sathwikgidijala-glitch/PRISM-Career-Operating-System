@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#0F172A" />
+  <rect x="16" y="16" width="480" height="480" rx="96" stroke="#1E293B" stroke-width="4" />
+  <!-- Left white input ray -->
+  <path d="M56 278 L188 242 L196 260 L56 296 Z" fill="#F8FAFC" fill-opacity="0.9" />
+  <!-- Refracted spectral rays exiting right -->
+  <path d="M308 214 L456 172 L456 206 L316 236 Z" fill="#38BDF8" />
+  <path d="M316 236 L456 226 L456 266 L326 264 Z" fill="#2563EB" />
+  <path d="M326 264 L456 286 L456 326 L334 292 Z" fill="#818CF8" />
+  <!-- Crisp geometric prism triangle -->
+  <path d="M256 110 L368 362 L144 362 Z" fill="#1E293B" stroke="#F8FAFC" stroke-width="14" stroke-linejoin="round" />
+  <!-- Internal facet highlight -->
+  <path d="M256 124 L306 352 L256 352 Z" fill="#2563EB" fill-opacity="0.55" />
+  <path d="M256 124 L204 352 L156 352 Z" fill="#F8FAFC" fill-opacity="0.12" />
+</svg>
